@@ -296,6 +296,23 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    icon: '📏',
+    name: 'AERE — AI Evaluation & Reliability Engine',
+    period: '2026',
+    description:
+      'An evaluation and release-gating engine for LLM applications: versioned datasets run against any model behind a provider interface (mock, OpenAI-compatible, HTTP), scored by documented deterministic and LLM-as-a-judge evaluators, and turned into policy-as-code quality gates with stable CI exit codes and baseline regression reports. Handles unreliable providers with timeouts, Retry-After-aware retries, a cost guard and crash-safe resume. Includes a classification module that grades LLM triage of test failures (precision, recall, F1, confusion matrix). 185 tests, over 90% coverage.',
+    tags: [
+      'Python',
+      'LLM Evaluation',
+      'Quality Gates',
+      'FastAPI',
+      'GitHub Actions',
+      'Reliability Engineering',
+    ],
+    url: 'https://github.com/kavikar/ai-evaluation-framework',
+    featured: true,
+  },
+  {
     icon: '🎲',
     name: 'GameNight',
     period: '2026',
